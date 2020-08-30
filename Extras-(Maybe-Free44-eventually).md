@@ -1,3 +1,18 @@
+Current State
+=============
+
 Maybe do some more edits if I work out a build and how to get some commands to appear in menus after finding out how to allocate opcodes.
 
-* */common/core_commands5.cc* - Does not evaluate `x^2*y` so adding it in `R24` (or an extra statistics register counted from the base if the location changed) seems good to me. Allows weighted SD population version (n - 1). This seems logical as any HP-41 compatibility required can expand and move the statistics registers or just work in linear compatibility mode as it only affects all sigma mode. Maybe weighted standard deviation should be my first new command `WSD` to work out how to add them. - *Rationale:* R24 is just an element of an expandable `REGS` matrix. Relocating the statistics base by `ΣREG` (maybe expanding the register array), moving `REGS` to a temporary variable or altering code to use another register are all valid solutions if needed.
+* */common/core_commands5.cc* - Does not evaluate `Σx^2*y` so adding it in `R24` (or an extra statistics register counted from the base if the location changed) seems good to me. Allows weighted SD population version (n - 1). This seems logical as any HP-41 compatibility required can expand and move the statistics registers or just work in linear compatibility mode as it only affects all sigma mode. Maybe weighted standard deviation should be my first new command `WSD` to work out how to add them. - *Rationale:* `R24` is just an element of an expandable `REGS` matrix. Relocating the statistics base by `ΣREG` (maybe expanding the register array), moving `REGS` to a temporary variable or altering code to use another register instead of `R24` are all valid solutions if needed.
+
+Future Ideas
+============
+
+* *Quadratic Regression*
+* *Algorithm Improvements or Options*
+* *Purifying Code and Variable Model*
+* *IoT*
+
+[Idea Webpage](https://kring.co.uk/2020/08/free42-android-app-longer-term/)
+
+Jacko
