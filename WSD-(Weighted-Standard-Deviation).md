@@ -1,0 +1,1 @@
+`WSD` Population weighted standard deviation. Calculated with help from the `R24` extended statistics register.
