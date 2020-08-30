@@ -1,0 +1,3 @@
+Maybe do some edits if I work out a build and how to get some commands to appear in menus after finding out how to allocate opcodes.
+
+* free42-1/common/core_commands5.cc - Does not evaluate `x^2*y` so adding it in `R24` (or an extra statistics register counted from the base if the location changed) seems good to me. Allows weighted SD population version (n - 1). This seems logical as any HP-41 compatibility required can expand and move the statistics registers or just work in linear compatibility mode as it only affects all sigma mode. Maybe weighted standard deviation should be my first new command `WSD` to work out how to add them.
