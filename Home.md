@@ -1,1 +1,3 @@
-A clone of Free42 but with extras added. This is due to the code base of Free42 being open yet not up for master edit regarding the perfection of implementation goals. 
+A clone of Free42 but with extras added. This is due to the code base of Free42 being open yet not up for master edit due to the perfection of implementation goals. I consider Free42 excellent, and worth a look. Also, the DM42 from SwissMicros is an excellent hardware implementation. The idea of the Free44 is born. No hardware changes. More flexible on the extras front (eventually), while keeping the principle of HP-42S compatibility except when minor code modification of programs would be required, and HP-41 compatibility is not adversely affected requiring simple changes to source or machine state to be useful.
+
+Jacko
