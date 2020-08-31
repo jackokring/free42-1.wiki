@@ -1,0 +1,1 @@
+`QF` enables or disables the quadratic fitting. It is independent of the `QΣ` setting, but can't be enabled unless `QΣ` is enabled. `CFIT` can then be used to find the best fit using an underlying quadratic with a linear, log, power or exponential map.
