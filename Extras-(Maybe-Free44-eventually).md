@@ -5,10 +5,11 @@ Maybe do some more edits if I work out a build and how to get some commands to a
 
 * */common/core_commands5.cc* - Does not evaluate `Σx^2*y` so adding it in `R24` (or an extra statistics register counted from the base if the location changed) seems good to me. Allows weighted SD population version (n - 1). This seems logical as any HP-41 compatibility required can expand and move the statistics registers or just work in linear compatibility mode as it only affects all sigma mode. Weighted standard deviation is my first new command `WSD` (working out how to add them). - *Rationale:* `R24` is just an element of an expandable `REGS` matrix. Relocating the statistics base by `ΣREG` (maybe expanding the register array), moving `REGS` to a temporary variable or altering code to use another register instead of `R24` are all valid solutions if needed. Involved edits to `PRΣ`, `CLΣ` and the command menu tables.
 
+* */common/core_commands5.cc* - Does not do quadratic regression. Add in 7 more statistics registers and use flags 19 (on) collect data and 20 (fit) quadratic fit. Adds commands `QΣ` (to enable data collection) and `QF` (to enable quadratic fit). - *Rationale:* Useful when you need it. The `REGS` may be expanded or statistics may be relocated via `ΣREG`.
+
 Future Ideas
 ============
 
-* *Quadratic Regression*
 * *Algorithm Improvements or Options*
 * *Purifying Code and Variable Model*
 * *IoT*
