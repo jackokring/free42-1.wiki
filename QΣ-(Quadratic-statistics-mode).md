@@ -1,1 +1,1 @@
-`QΣ` enables the extended quadratic statistics mode. Data will from this point on also affect the extended statistics registers. `CLΣ` is recommended to avoid older results before the `QΣ` from affecting the maths.
+`QΣ` enables or disables the extended quadratic statistics mode. Data will from this point on also affect the extended statistics registers. `CLΣ` is recommended to avoid older results before the `QΣ` from affecting the maths.
