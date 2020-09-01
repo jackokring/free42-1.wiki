@@ -1,0 +1,1 @@
+`SRCL` restores the stack to the state just before `GEN` was run last. This allows the program run by `GEN` to restore the stack and then arrange it for an `RTN`. This provides easier first-class functions by allowing programs to behave more like inbuilt functions without as many explicit variables. If `GEN` has not been executed, then the stack is left alone.
