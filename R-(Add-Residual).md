@@ -1,0 +1,1 @@
+`+R` adds X and Y and returns the sum in Y and the residual of X not added remains in X. Useful for precision accumulation over many terms as it can be added to when future element residuals add to make a significant accumulation to add. `+R` is available on the third modes menu page for when you want to operate at a higher precision manually.
