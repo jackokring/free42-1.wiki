@@ -7,6 +7,8 @@ Maybe do some more edits if I work out a build and how to get some commands to a
 
 * */common/core_commands5.cc* - Does not do quadratic regression. Add in 7 more statistics registers and use flags 19 (on) collect data and 20 (fit) quadratic fit. Adds commands `QΣ` (to enable data collection) and `QF` (to enable quadratic fit). - *Rationale:* Useful when you need it. The `REGS` may be expanded or statistics may be relocated via `ΣREG`. The default size of `REGS` now 32. `SLOPE` returns a complex number if q quadratic fit is done, and the squared term is the imaginary and linear term is real.
 
+* */common/core_commands5.cc* - Makes operator calculation difficult by not having access to a functional argument. Adds command `GEN` which uses a previous `PGMINT` command to obtain a function name to iterate over. Any function in its turn may use `GEN` (to become an operator) and call the marked for integration function. - *Rationale:* - Saves on horrid indirect addressing and as many operators are related to calculus the `PGMINT` command was seconded (retaining all previous functionality too).
+
 Future Ideas
 ============
 
