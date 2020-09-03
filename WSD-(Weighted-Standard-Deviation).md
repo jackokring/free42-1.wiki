@@ -1,1 +1,0 @@
-`WSD` Population weighted standard deviation. Calculated with help from the `R24` extended statistics register. `R24` is the only extended register used in `ALLΣ` mode (not identical to the HP-42S), and `WSD` will return an error in `LINΣ` mode. A deeper of `yx^2` and its effect on the variance of distributions makes `QΣ` mode an interesting one.
