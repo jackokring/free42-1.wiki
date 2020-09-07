@@ -1,3 +1,0 @@
-`MSTO` and `MRCL` store and recall the value of the last variable introduced with `MVAR`. This allows the indirect parameterization of programs and functions. `GEN` also saves the implicit variable name so allowing generator nesting of this feature. `MVAR "VAR" MRCL` recalls the variable VAR for example. `MSTO` only makes a local variable so as to not fill the variables catalog up, and the variable (if made) is therefore not available to any caller program of the program containing the `MSTO`.
-
-Using `MVAR` may place a parameterized program on the solve menu when in context it would not make sense to solve the program. This is a minor issue considering the flexibility with indirect parameterized programs.
