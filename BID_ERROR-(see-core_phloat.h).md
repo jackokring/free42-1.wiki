@@ -1,0 +1,1 @@
+`BID_ERROR is undefined to simplify compile requirements. It will prevent BID128 extended precision state saves from importing if not defined. It allows compilation as long as BCD_MATH is not set.
