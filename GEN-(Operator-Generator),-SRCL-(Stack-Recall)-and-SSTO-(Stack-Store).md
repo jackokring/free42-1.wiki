@@ -4,4 +4,4 @@
 
 `SSTO` saves the stack in case `GEN` is not used to do this. This allows user programs to not have to use `GEN` to save state, and `SRCL` can then be used with `SSTO` to make programs where some of the stack and `LAST X` can be preserved. Only the full stack is preserved, and any change to what needs restoring has to be saved to alter the stack after the `SRCL` command. Using temporary registers like `STO 00 SRCL RCL 00` will return a new X register with the stack rolled up. `SSTO` is not required if `GEN` is used as `GEN` does an effective `SSTO` as part of what it does.
 
-You must use `SRCL` to restore implicit variables stacked by `GEN` if you wish to recursively nest `GEN` (via `PGMINT`) and `ATOM` (for use with `MSTO` and `MRCL`).
+You must use `SRCL` to restore implicit variables stacked by `GEN` if you wish to recursively nest `GEN` (via `PGMINT`) and `ATOM` (for use with `MSTO` and `MRCL`). `SSTO` will save the implicit `ATOM` MVAR but not the `PGMINT` implicit variable so that `SSTO` and `SRCL` can be used as an entry-exit pair without `GEN`.
