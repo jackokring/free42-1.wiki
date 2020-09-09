@@ -1,0 +1,3 @@
+under construction...
+
+`CFR` accepts a real in Y to convert into a continued fraction. X specifies the number of terms to return. A new matrix of size X by 1 is returned in X, and Y returns the continuation real for further terms if needed.
