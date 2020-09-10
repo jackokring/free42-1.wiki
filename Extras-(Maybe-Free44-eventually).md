@@ -9,7 +9,11 @@ Maybe do some more edits if I work out a build and how to get some commands to a
 
 * */common/core_commands5.cc* - Makes operator calculation difficult by not having access to a functional argument. Adds command `GEN` which uses a previous `PGMINT` command to obtain a function name to iterate over. Any function in its turn may use `GEN` (to become an operator) and call the marked for integration function. - *Rationale:* Saves on horrid indirect addressing and as many operators are related to calculus the `PGMINT` command was seconded (retaining all previous functionality too). Added `SRCL` to recall the stack from just before the last `GEN`. Added `SSTO` for completeness.
 
-* */common/core_commands5.cc* - Adds command `+R` to add X and Y and return the sum in Y and the residual of X not added remains in X. - *Rationale:* Useful for precision accumulation.
+* */common/core_commands5.cc* - Adds commands `+R` to add X and Y and return the sum in Y and the residual of X not added remains in X and `WCSD` for standard deviation correction. - *Rationale:* Useful for precision accumulation, and getting your stats right.
+
+* */common/core_commands5.cc* - Adds commands `SRCL`, `SSTO`, `MSTO`, `MRCL` and `ATOM` for operator and menu variable abstarctions. - *Rationale:* Useful for program abstraction.
+
+* */common/core_commands2.cc* - Adds commands `QPI` for a rational display mode, `CFR` for continued fractions and `LTR` for continuations and yielding. - *Rationale:* Useful to have and `LTR` might be easy logic complexity by placing decision state into a future code execution choice.
 
 Future Ideas
 ============
