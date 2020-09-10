@@ -1,0 +1,1 @@
+`LTR` postpones the currently executing program and returns to the caller while keeping the callee's local variable frame intact. After the caller returns the code after `LTR` is executed in the caller's local variable frame with any `RTN` exiting back to the caller's caller. `LTR` is a restricted operation and must have a program return stack extry to go back to.
