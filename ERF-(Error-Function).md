@@ -1,0 +1,1 @@
+`ERF` calculates the real error function. This can be used to build programs to calculate the normal distribution CDF amongst other things. This is actually an inbuilt library function and fundamental enough that it should be in the standard function set. Like `GAMMA` it does not work on complex values or complex matrices.
