@@ -15,6 +15,8 @@ Maybe do some more edits if I work out a build and how to get some commands to a
 
 * */common/core_commands2.cc* - Adds commands `QPI` for a rational display mode, `CFR` for continued fractions and `LTR` for continuations and yielding. Also `CFA` for asymptotics.  - *Rationale:* Useful to have and `LTR` might be easy logic complexity by placing decision state into a future code execution choice.
 
+And more stuff!
+
 Future Ideas
 ============
 
