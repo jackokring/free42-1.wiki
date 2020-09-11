@@ -1,3 +1,0 @@
-`QPI` is a display mode (affecting reals only) where the lowest denominator rational approximation with some common wrapper processing is displayed if it will fit on the display line, otherwise, the default display (`FIX`, `ENG`, `SCI` or `ALL` without `QPI`) for that line is shown. `RND` does not use the approximation. It uses the default for the display without `QPI`.
-
-`CFR` accepts a real in Y to convert into a continued fraction. X specifies the number of terms to return. A new matrix of size X by 1 is returned in X, and Y returns the continuation real for further terms if needed.
