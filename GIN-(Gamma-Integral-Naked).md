@@ -1,0 +1,1 @@
+`GIN` evaluates y^(x - 1) * e^-y without causing any range error or complex residual. This is essential for the calculation of incomplete gamma functions and exponential integral functions using the `INTEG` and related commands. Having this function in such a form including "simulating" the sign change below zero y register for any real x and y.
